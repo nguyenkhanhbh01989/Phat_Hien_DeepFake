@@ -1,0 +1,17 @@
+# Core Deep Learning Framework
+torch
+torchvision
+
+# Face detection and pre-processing
+facenet-pytorch
+
+# Image and Video Processing
+opencv-python
+Pillow
+
+# Numerical operations
+numpy
+
+# Advanced PyTorch models (for XceptionNet)
+timm
+
