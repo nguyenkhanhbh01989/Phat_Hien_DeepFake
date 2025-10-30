@@ -1,17 +1,57 @@
+# # Core Deep Learning Framework
+# torch
+# torchvision
+
+# # Face detection and pre-processing
+# facenet-pytorch
+
+# # Image and Video Processing
+# opencv-python
+# Pillow
+
+# # Numerical operations
+# numpy
+
+# # Advanced PyTorch models (for XceptionNet)
+# timm
+
+
+
+# ==========================================
 # Core Deep Learning Framework
+# ==========================================
 torch
 torchvision
 
+# ==========================================
 # Face detection and pre-processing
+# ==========================================
 facenet-pytorch
 
+# ==========================================
 # Image and Video Processing
+# ==========================================
 opencv-python
 Pillow
+mss
+pygetwindow
+pywin32
 
+# ==========================================
 # Numerical operations
+# ==========================================
 numpy
 
-# Advanced PyTorch models (for XceptionNet)
+# ==========================================
+# Advanced PyTorch models (for XceptionNet / EfficientNet)
+# ==========================================
 timm
+tqdm
+
+# ==========================================
+# GUI and utilities
+# ==========================================
+tkinter    # Có sẵn trong Python trên Windows, không cần cài qua pip (ghi chú để rõ)
+
+
 
