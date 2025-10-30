@@ -1,0 +1,28 @@
+# Môi trường ảo
+.venv/
+venv/
+
+# File biên dịch Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Thư viện nhị phân lớn
+*.dll
+*.so
+*.dylib
+
+# File mô hình hoặc dữ liệu lớn
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
